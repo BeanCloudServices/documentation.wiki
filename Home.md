@@ -1,1 +1,1 @@
-Welcome to the documentation wiki!
+Follow this guideline about [Federated multi-account access for AWS CodeCommit](https://aws.amazon.com/blogs/devops/federated-multi-account-access-for-aws-codecommit/) to setup codecommit for use with [AWS IAM Identity Center (successor to AWS SSO)](https://aws.amazon.com/iam/identity-center/)
